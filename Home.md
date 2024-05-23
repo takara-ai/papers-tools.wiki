@@ -6,7 +6,7 @@ Welcome to the Takara.ai Resources Wiki! This Wiki is your go-to place for acces
 
 ### Research Papers
 - [Machine Learning](https://github.com/takara-ai/takara-ai-resources/wiki/Machine-Learning)
-- [Deep Learning](../🧠-Deep-Learning-Papers)
+- [Deep Learning](.././🧠-Deep-Learning-Papers)
 - [Natural Language Processing](https://github.com/takara-ai/takara-ai-resources/wiki/Natural-Language-Processing)
 - [Computer Vision](https://github.com/takara-ai/takara-ai-resources/wiki/Computer-Vision)
 - [Reinforcement Learning](https://github.com/takara-ai/takara-ai-resources/wiki/Reinforcement-Learning)
