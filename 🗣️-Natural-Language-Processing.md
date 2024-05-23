@@ -1,4 +1,4 @@
-This directory contains curated research papers related to deep learning.
+This directory contains curated research papers related to natural language processing.
 
 ## Papers
 
