@@ -1,5 +1,7 @@
 This page contains curated research papers related to computer vision.
 
+## Papers
+
 ### Adversarial Diffusion Distillation
 
 - **Authors**: Axel Sauer, Dominik Lorenz, Andreas Blattmann, Robin Rombach
