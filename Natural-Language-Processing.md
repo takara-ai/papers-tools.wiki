@@ -1,0 +1,10 @@
+This directory contains curated research papers related to deep learning.
+
+## Papers
+
+### RWKV: Reinventing RNNs for the Transformer Era
+
+- **Authors**: Bo Peng, Eric Alcaide, Quentin Anthony, Alon Albalak, Samuel Arcadinho, Stella Biderman, Huanqi Cao, Xin Cheng, Michael Chung, Xingjian Du, Matteo Grella, Kranthi Kiran GV, Xuzheng He, Haowen Hou, Jiaju Lin, Przemysław Kazienko, Jan Kocoń, Jiaming Kong, Bartłomiej Koptyra, Hayden Lau, Krishna Sri Ipsit Mantri, Ferdinand Mom, Atsushi Saito, Guangyu Song, Xiangru Tang, Bolun Wang, Johan S. Wind, Stanisław Woźniak, Ruichong Zhang, Zhenyuan Zhang, Qihang Zhao, Peng Zhou, Qinghua Zhou, Jian Zhu, Rui-Jie Zhu
+- **Link**: [Paper Link](https://arxiv.org/abs/2305.13048)
+- **Affiliation**: Generative AI Commons, EleutherAI, University of Barcelona, Charm Therapeutics, Ohio State University, University of California Santa Barbara, Zendesk, Booz Allen Hamilton, Tsinghua University, Peking University, Storyteller.io, Crisis24, New York University, National University of Singapore, Wroclaw University of Science and Technology, Databaker Technology, Purdue University, Criteo AI Lab, Epita, Nextremer, Moves, Yale University, RuoxinTech, University of Oslo, University of Science and Technology of China, Kuaishou Technology, University of British Columbia, University of California Santa Cruz, University of Electronic Science and Technology of China
+- **Summary**: This paper introduces RWKV, a novel model architecture that integrates the strengths of Recurrent Neural Networks (RNNs) and Transformers to enhance efficiency in handling sequential data. RWKV leverages a linear attention mechanism, enabling parallelizable training akin to Transformers while maintaining the efficient inference characteristic of RNNs. The model scales up to 14 billion parameters, showing competitive performance with similar-sized Transformers but with improved computational and memory efficiency. This work represents a significant advancement in addressing the trade-offs between computational efficiency and model performance in sequence processing tasks. 
