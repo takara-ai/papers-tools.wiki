@@ -1,0 +1,1 @@
+This page contains curated research papers related to computer vision.
