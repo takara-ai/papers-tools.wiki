@@ -2,7 +2,7 @@ This page contains curated tools related to libraries.
 
 ## Tools
 
-### Tokenizer
+### OpenAI Tokenizer
 
 - **Authors**: OpenAI
 - **Link**: [Tokenizer](https://platform.openai.com/tokenizer)
